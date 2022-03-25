@@ -4,7 +4,7 @@ IFF the path is `/clinicaltrials/<trial_id>`
 
 The decision tree for how to redirect is:
 
-Look up `<trial_id>`
+Look up `<trial_id>` (assumes `<trial_id>` is either an NCI ID or an NCT ID)
 
 Was `<trial_id>` found?
     **Yes:** Redirect to the trial details page.
