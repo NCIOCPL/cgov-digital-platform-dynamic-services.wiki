@@ -7,12 +7,12 @@ The decision tree for how to redirect is:
 Look up `<trial_id>` (assumes `<trial_id>` is either an NCI ID or an NCT ID)
 
 Was `<trial_id>` found?
-    **Yes:** Redirect to the trial details page.
-    **No:**  Continue
+- **Yes:** Redirect to the trial details page.
+- **No:**  Continue
 
 Does `<trial_id>` match the format NCT followed by 1-8 digits (`^NCT[0-9]{1,8}$`)?
-    **Yes:** Redirect to clinicaltrials.gov
-    **No:**  Continue
+- **Yes:** Redirect to clinicaltrials.gov
+- **No:**  Continue
 
 Did execution get this far?
-    **Yes:** Return a 404 status.
+- **Yes:** Return a 404 status.
